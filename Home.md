@@ -3,4 +3,4 @@
 - [Razor Pages Examples](https://github.com/sleeuwen/UrlActionGenerator/wiki/Razor-Pages-Examples)
 
 ### Technical details
-- [How It Works](How it works)
+- [How It Works](https://github.com/sleeuwen/UrlActionGenerator/wiki/How-it-works)
