@@ -2,7 +2,7 @@
 
 ### Simple razor page
 **/Pages/Index.cshtml**
-```C#
+```razor
 @page
 <h1>Index</h1>
 ```
