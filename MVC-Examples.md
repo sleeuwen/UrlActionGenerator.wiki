@@ -16,14 +16,8 @@ public class HomeController : Controller
 
 **Usage:**
 ```C#
-Url.Actions().Home.Index()
+Url.Actions().Home.Index() // returns "/Home/Index"
 ```
-
-**Result:**
-```C#
-"/Home/Index"
-```
-
 
 ### Simple controller action with parameters (including default parameter values)
 **Controller:**
@@ -39,14 +33,8 @@ public class HomeController : Controller
 
 **Usage:**
 ```C#
-Url.Actions().Home.Search(1);
-Url.Actions().Home.Search(2, 50);
-```
-
-**Result:**
-```C#
-"/Home/Search?page=1"
-"/Home/Search?page=2&pageSize=50"
+Url.Actions().Home.Search(1); // returns "/Home/Search?page=1"
+Url.Actions().Home.Search(2, 50); // returns "/Home/Search?page=2&pageSize=50"
 ```
 
 ### Simple controller action inside an area
@@ -64,10 +52,5 @@ public class HomeController : Controller
 
 **Usage:**
 ```C#
-Url.AdminActions().Home.Index("value");
-```
-
-**Result:**
-```C#
-"/Admin/Home/Index?str=value"
+Url.AdminActions().Home.Index("value"); // returns "/Admin/Home/Index?str=value"
 ```
