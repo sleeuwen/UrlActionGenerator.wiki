@@ -1,1 +1,1 @@
-# Usage examples for ASP.NET Core MVC apps
+# Usage examples for MVC apps
