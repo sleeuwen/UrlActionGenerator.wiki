@@ -33,7 +33,7 @@ public class HomeController : Controller
 
 **Usage:**
 ```C#
-Url.Actions().Home.Search(1); // "/Home/Search?page=1"
+Url.Actions().Home.Search(1);     // "/Home/Search?page=1"
 Url.Actions().Home.Search(2, 50); // "/Home/Search?page=2&pageSize=50"
 ```
 
