@@ -15,7 +15,7 @@ public class HomeController : Controller
 ```
 
 **Usage:**
-```
+```C#
 Url.Actions().Home.Index()
 ```
 
