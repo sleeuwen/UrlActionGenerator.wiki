@@ -20,8 +20,8 @@ Url.Actions().Home.Index()
 ```
 
 **Result:**
-```
-/Home/Index
+```C#
+"/Home/Index"
 ```
 
 
@@ -38,15 +38,16 @@ public class HomeController : Controller
 ```
 
 **Usage:**
-```
+```C#
 Url.Actions().Home.Search(1);
 Url.Actions().Home.Search(2, 50);
 ```
 
 **Result:**
+```C#
+"/Home/Search?page=1"
+"/Home/Search?page=2&pageSize=50"
 ```
-/Home/Search?page=1
-/Home/Search?page=2&pageSize=50
 
 ### Simple controller action inside an area
 **Controller:**
@@ -62,12 +63,11 @@ public class HomeController : Controller
 ```
 
 **Usage:**
-```
+```C#
 Url.AdminActions().Home.Index("value");
 ```
 
 **Result:**
-```
-/Admin/Home/Index?str=value
-```
+```C#
+"/Admin/Home/Index?str=value"
 ```
