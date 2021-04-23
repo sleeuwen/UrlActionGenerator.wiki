@@ -21,7 +21,7 @@
 
 ***Usage***
 ```C#
-@Url.Pages().Detail(id: 2) // => "/2"
+@Url.Pages().Detail(id: 2) // => "/Detail/2"
 ```
 
 ### Razor page with model 
