@@ -50,3 +50,16 @@ namespace AspNetCoreSamplePages
 ```C#
 @Url.Pages().Model(page: 2) // => "/Model?page=2"
 ```
+
+
+### Page in an area
+***/Areas/Admin/Pages/Index.cshtml***
+```razor
+@page
+<h1>Admin Area</h1>
+```
+
+***Usage***
+```C#
+@Url.AdminPages().Index() // => "/Admin/"
+```
