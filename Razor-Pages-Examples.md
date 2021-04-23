@@ -40,6 +40,7 @@ namespace AspNetCoreSamplePages
     {
         public void OnGet(int page)
         {
+            //...
         }
     }
 }
