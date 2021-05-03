@@ -36,7 +36,7 @@
 ```C#
 namespace AspNetCoreSamplePages
 {
-    public class Model
+    public class Model : PageModel
     {
         public void OnGet(int page)
         {
@@ -49,6 +49,37 @@ namespace AspNetCoreSamplePages
 ***Usage***
 ```C#
 @Url.Pages().Model(page: 2) // => "/Model?page=2"
+```
+
+
+### Page with specific handler
+***/Pages/Index.cshtml***
+```razor
+@page
+@model AspNetCoreSamplePages.IndexModel
+<h1>Handler</h1>
+```
+
+***/Pages/Index.cshtml.cs***
+```C#
+namespace AspNetCoreSamplePages
+{
+    public class IndexModel : PageModel
+    {
+        public void OnGet()
+        {
+        }
+
+        public void OnGetSpecific()
+        {
+        }
+    }
+}
+```
+
+***Usage***
+```C#
+@Url.Pages().IndexHandlers.Specific() // => "/?handler=Specific"
 ```
 
 
